@@ -25,6 +25,9 @@ abstract class Veiculo {
     public int getAno () {
         return Ano;
     }
+    public String getPlaca (){
+        return Placa;
+    }
     public double getPrecoBase () {
         return precoBase;
     }
@@ -35,17 +38,8 @@ abstract class Veiculo {
         }
         this.precoBase = precoBase;
     }
-    public String toString() {
-        return Marca + " " + Modelo + " (" + Ano + ")";
-    }
-    abstract class Carro extends Veiculo{
-        private int quantidadePortas;
-
-        public Carro (String marca, String modelo, int ano, String placa, double precoBase, int quantidadePortas){
-            super(marca, modelo, ano, placa, precoBase);
-            this.quantidadePortas = quantidadePortas;
-
-        }
+    public String exibirDados() {
+        return Marca + " " + Modelo + " (" + Ano + ")" + " " + Placa +  " " + precoBase;
     }
     }
 
