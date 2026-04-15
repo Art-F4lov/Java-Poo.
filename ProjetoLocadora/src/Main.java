@@ -1,3 +1,5 @@
+import java.util.Scanner;
+
 public class Main {
     public static void main(String[] args) {
 //
@@ -12,5 +14,18 @@ public class Main {
         locadora.adicionarVeiculo(motoca1);
 
         locadora.listarVeiculo();
+
+        int tamanho = locadora.getFrota().size();
+
+        Scanner sc = new Scanner(System.in);
+        System.out.printf("Escolha o veículo (1 a " + tamanho + "): ");
+        int veiculoSelecionado = sc.nextInt();
+
+        System.out.println("Quantos dias você deseja ficar com o veículo ?");
+        int dias = sc.nextInt();
+
+        locadora.aluguelVeiculo(dias, veiculoSelecionado);
+
+
     }
 }

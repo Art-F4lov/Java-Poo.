@@ -18,6 +18,6 @@ public class Motoca extends Veiculo {
     }
     @Override
     public String exibirDados(){
-        return super.exibirDados() + " " + cilindrada;
+        return super.exibirDados() + " " + cilindrada + "cc";
     }
 }

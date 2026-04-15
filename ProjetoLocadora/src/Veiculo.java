@@ -39,7 +39,7 @@ abstract class Veiculo {
         this.precoBase = precoBase;
     }
     public String exibirDados() {
-        return Marca + " " + Modelo + " (" + Ano + ")" + " " + Placa +  " " + precoBase;
+        return Marca + " " + Modelo + " (" + Ano + ")" + " " + Placa +  " ";
     }
     }
 

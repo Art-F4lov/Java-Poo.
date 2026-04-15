@@ -20,6 +20,6 @@ public class Carro extends Veiculo{
     }
     @Override
   public String exibirDados(){
-        return super.exibirDados() + " " + quantidadePortas;
+        return super.exibirDados() + " " + quantidadePortas +" portas";
   }
 }
